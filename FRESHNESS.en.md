@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Valais: systematic collection (lex.vs.ch) · `switzerland/valais/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 06:53 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-02 06:27 UTC**.
 - Acts held here: 692; current at the source: 692; changed at the source since the version held here: 0; no longer at the source: 0.
-- Compared with the source in this read: 116 of the 692 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 0 (—); with no reason: 0.
+- Compared with the source in this read: 119 of the 692 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 2 (in force later: 2); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
