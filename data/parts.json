@@ -808,6 +808,13 @@
     "916-500"
    ],
    "sha256": "ce5118cedfc6e9e0f423cb2d964e0d984c45d1cbf52b0bd7bcf614d6fd22ea84"
+  },
+  "95-watch-20261210-001.json": {
+   "acts": [
+    "414-701",
+    "414-702"
+   ],
+   "sha256": "3abc1a1478760dc72cd5e0c8e7973891e2ab1f8e427c1092f4d4a12eeb56e7a9"
   }
  },
  "schema": 1

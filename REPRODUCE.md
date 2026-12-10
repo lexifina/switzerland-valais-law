@@ -1,6 +1,6 @@
 # How this repository was made (Valais)
 
-This file is written by the build on 2026-11-05, the day the source data was retrieved.
+This file is written by the build on 2026-12-10, the day the source data was retrieved.
 
 ## Sources
 
@@ -325,8 +325,8 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `413-210-otes` | Ordonnance concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général | 2 | 2008-03-01 to 2021-08-01 |
 | `414-300-reglement-es-social` | Règlement d'études concernant les filières école supérieure (ES) éducation de l’enfance et maîtrise socioprofessionnelle de la Haute Ecole Spécialisée de Suisse occidentale Valais-Wallis | 4 | 2013-09-01 to 2025-08-01 |
 | `414-305` | Règlement d’études concernant la filière ES (école supérieure) en soins infirmiers | 3 | 2018-09-01 to 2022-09-01 |
-| `414-701` | Ordonnance concernant le statut du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | 2 | 2016-09-01 to 2022-04-01 |
-| `414-702` | Ordonnance concernant le traitement du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | 2 | 2016-09-01 to 2022-04-01 |
+| `414-701` | Ordonnance concernant le statut du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | 3 | 2016-09-01 to 2026-09-01 |
+| `414-702` | Ordonnance concernant le traitement du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | 3 | 2016-09-01 to 2026-09-01 |
 | `414-703` | Ordonnance concernant la gestion et le contrôle financier et des prestations de la HES-SO Valais/Wallis | 2 | 2015-01-01 to 2017-12-31 |
 | `414-705-o-langues-hes-so-vs-ws` | Ordonnance concernant l'usage du français et/ou de l'allemand dans l'enseignement à la HES-SO Valais/Wallis et dans ses relations avec les étudiants | 1 | 2019-09-01 to 2019-09-01 |
 | `414-720` | Règlement des modules complémentaires santé | 2 | 2016-09-01 to 2020-08-01 |
@@ -715,19 +715,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `705-101-aihc` | Accord intercantonal harmonisant la terminologie dans le domaine des constructions | 1 | 2018-01-01 to 2018-01-01 |
 | `916-500` | Arrêté concernant l'estivage 2026 | 8 | 2019-03-18 to 2026-04-01 |
 
-The build made 1176 commits:
+The build made 1178 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 692 | first version of an act |
-| 471 | one law on its in-force day |
+| 692 | baseline texts where the record starts |
+| 473 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 13 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 4 commits on the branch `futur`: laws not yet in force on 2026-11-05.
+- 4 commits on the branch `futur`: laws not yet in force on 2026-12-10.
 - 24 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1180 laws in the record.
-- 1722 tags.
+- 1182 laws in the record.
+- 1727 tags.
 
 ## Dates
 
@@ -739,13 +741,13 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `a8abc03db3ba5d4e89758742581f24fe72b8eda48f2226986a430cea79a3a655` (22285414 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `211d9147535fcbd2d4c7c9b27fc59be3f6c04fa3a17f788c2ac9e7935f6844f9` (22531290 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-1279 versions of 692 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -772,7 +774,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 

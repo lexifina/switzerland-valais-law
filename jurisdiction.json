@@ -1,11 +1,11 @@
 {
-  "path": "ch-vs",
-  "code": "CH-VS",
-  "name": "Valais",
-  "level": "canton",
-  "parent": "ch",
-  "repo": "https://github.com/lexifina/switzerland-valais-law",
-  "build": "built: 688 in-force normative RS entries (1267 versions), including additional current texts and extractable textual annexes; 2 candidate acts held for annex extraction",
-  "language": "fr",
-  "sources": 1
+ "path": "switzerland/valais",
+ "code": "CH-VS",
+ "name": "Valais",
+ "level": "canton",
+ "parent": "switzerland",
+ "repo": "https://github.com/lexifina/switzerland-valais-law",
+ "build": "built: 688 in-force normative RS entries (1267 versions), including additional current texts and extractable textual annexes; 2 candidate acts held for annex extraction",
+ "language": "fr",
+ "sources": 1
 }
