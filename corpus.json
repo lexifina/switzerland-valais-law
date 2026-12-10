@@ -1,17 +1,17 @@
 {
  "corpus": "ch/valais/acts",
  "path": "switzerland/valais/acts",
+ "scope": "selected-acts",
  "acts": 692,
  "future_branch": "futur",
  "publisher": "Canton du Valais, RS (lex.vs.ch)",
  "name": "Valais",
- "code": "CH-VS",
  "language": "fr",
- "coverage": "692 acts, 1172 dated versions from 1802-09-04 to 2026-11-01",
+ "coverage": "692 acts of Valais with every dated version the source gives (1278 versions), in force from 1802-09-04 to 2026-11-05",
  "history": "in-force",
  "history_from": "1802-09-04",
  "record_to": "2026-11-05",
- "checked_on": "2026-11-05",
- "record_note": "Publisher: Canton du Valais, RS (lex.vs.ch).",
+ "checked_on": "2026-12-10",
+ "record_note": "Texts from Canton du Valais, RS (lex.vs.ch).",
  "in_force_trailer": "In-force"
 }
