@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Valais: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:47 UTC, Valais: Systematische Sammlung (lex.vs.ch): 133 Adressen gelesen; 0 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Valais: Systematische Sammlung (lex.vs.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Valais: Systematische Sammlung (lex.vs.ch)](https://lex.vs.ch/) | `<act>/` | täglich | 2026-12-10 00:47 UTC | Änderungen gefunden | beobachtet |
+| [Valais: Systematische Sammlung (lex.vs.ch)](https://lex.vs.ch/) | `<act>/` | täglich | 2026-12-10 00:47 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-valais-20261211t150703z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-valais-20261211t140720z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-valais-20261211t130726z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-valais-20261211t120804z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-valais-20261211t112207z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-valais-20261211t100709z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-valais-20261211t090709z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-valais-20261211t052950z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:44](checks/2026-12.md#ch-lexwork-valais-20261210t004415z) | lexwork-valais | 133 | 0 | 2 | 0 | 0 (0) | Änderungen gefunden `verify-differ` | [3](https://github.com/lexifina/switzerland-valais-law/compare/05c182dc628b...03f47a704ac8) |
 | [2026-12-09 16:13](checks/2026-12.md#ch-lexwork-valais-20261209t161344z) | lexwork-valais | 128 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` `audit-disagrees` | — |
 | [2026-12-08 06:19](checks/2026-12.md#ch-lexwork-valais-20261208t061904z) | lexwork-valais | 124 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
