@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:10:21Z",
+ "generated": "2026-12-13T15:10:47Z",
  "latest": {
   "lexwork-valais|switzerland/valais/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-valais-20261212T150658Z",
+   "check_id": "ch-lexwork-valais-20261213T150718Z",
    "commits": null,
    "corpus": "switzerland/valais/acts",
    "error": "RuntimeError: switzerland-valais-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:07:00Z",
+   "finished": "2026-12-13T15:07:20Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-valais",
-   "started": "2026-12-12T15:06:58Z",
+   "started": "2026-12-13T15:07:18Z",
    "unexplained": 0,
    "verify": null
   }
