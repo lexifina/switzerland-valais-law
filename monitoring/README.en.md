@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Valais only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-21 15:07 UTC, Valais: systematic collection (lex.vs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-22 15:07 UTC, Valais: systematic collection (lex.vs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-valais-20261222t150746z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-valais-20261222t141020z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-valais-20261222t131000z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 12:10](checks/2026-12.md#ch-lexwork-valais-20261222t121001z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 11:10](checks/2026-12.md#ch-lexwork-valais-20261222t111029z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 10:10](checks/2026-12.md#ch-lexwork-valais-20261222t101015z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 09:10](checks/2026-12.md#ch-lexwork-valais-20261222t091017z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 08:10](checks/2026-12.md#ch-lexwork-valais-20261222t081002z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-22 05:20](checks/2026-12.md#ch-lexwork-valais-20261222t052010z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 15:07](checks/2026-12.md#ch-lexwork-valais-20261221t150713z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 14:07](checks/2026-12.md#ch-lexwork-valais-20261221t140720z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-21 13:07](checks/2026-12.md#ch-lexwork-valais-20261221t130711z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
