@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Valais only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:25 UTC, Valais: systematic collection (lex.vs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:07 UTC, Valais: systematic collection (lex.vs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-valais-20261229t150722z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-valais-20261229t140732z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-valais-20261229t130726z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-valais-20261229t120850z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-valais-20261229t110733z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-valais-20261229t100724z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-valais-20261229t080856z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:21](checks/2026-12.md#ch-lexwork-valais-20261229t052108z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-valais-20261226t212521z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-valais-20261223t081006z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-valais-20261223t052040z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,11 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:25](checks/2026-12.md#ch-lexwork-valais-20261202t062510z) | lexwork-valais | 127 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:51](checks/2026-12.md#ch-lexwork-valais-20261201t065110z) | lexwork-valais | 124 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:49](checks/2026-11.md#ch-lexwork-valais-20261130t064925z) | lexwork-valais | 330 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:42](checks/2026-11.md#ch-lexwork-valais-20261129t064216z) | lexwork-valais | 339 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 08:19](checks/2026-11.md#ch-lexwork-valais-20261128t081953z) | lexwork-valais | 296 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 07:09](checks/2026-11.md#ch-lexwork-valais-20261128t070915z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 06:39](checks/2026-11.md#ch-lexwork-valais-20261128t063957z) | lexwork-valais | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-27 06:57](checks/2026-11.md#ch-lexwork-valais-20261127t065712z) | lexwork-valais | 270 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
