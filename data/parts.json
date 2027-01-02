@@ -815,6 +815,13 @@
     "414-702"
    ],
    "sha256": "3abc1a1478760dc72cd5e0c8e7973891e2ab1f8e427c1092f4d4a12eeb56e7a9"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "211-1-lacc",
+    "412-5-lffp"
+   ],
+   "sha256": "bd123801c31a0fb94efb6eeeac90ce275688d19966c8f060ce296c587a0102d7"
   }
  },
  "schema": 1
