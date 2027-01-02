@@ -6434,7 +6434,7 @@
      "text_as_of": null,
      "units": 50,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/1409",
-     "sha256": "916ae30c23ffaa72623464cc5ef7679a53a8cbc7c9b9eead302bc8444a9ae188"
+     "sha256": "3821ab25691e69e9fe29d6e38db8ae53ac86736a5f6937aa2fa0dbdfac83909d"
     },
     {
      "from": "2017-02-01",
@@ -6443,7 +6443,7 @@
      "text_as_of": null,
      "units": 50,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2291",
-     "sha256": "bdd1b12f813b1785e70226e82f7582fba2b31ccf251d2052680417ab209e132d"
+     "sha256": "7e8d65fa1e8a835bb5f98531bf91367dd675ebeb1adacdd3f745b5e859ca1305"
     },
     {
      "from": "2018-02-01",
@@ -6452,7 +6452,7 @@
      "text_as_of": null,
      "units": 50,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2404",
-     "sha256": "69b332dce908c2251e3f524294e72565903a3b0f0e7636302cf3adfdc309263e"
+     "sha256": "07cef0b577c7c09e2676178f070f958dc6eba68c1ff3d05707dca54b47b7f312"
     },
     {
      "from": "2023-01-01",
@@ -6461,7 +6461,7 @@
      "text_as_of": null,
      "units": 44,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3073",
-     "sha256": "6d83924e8d058e0a9a861e9742fd5d4a90111445030412a1adfe418d0847493e"
+     "sha256": "fc00d5d27c6d2535714c5ab7dcd37cceb6a744fb9db01d2ddd431a136b8337cf"
     },
     {
      "from": "2023-07-01",
@@ -6470,7 +6470,7 @@
      "text_as_of": null,
      "units": 44,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3226",
-     "sha256": "3aa30d30f43c9d09855cb883024f36ff53211e3cdcc9c6cef31f97aafe735fa5"
+     "sha256": "ebc49942534f9f2fafdfe42dbbc0a6f147bbc755cbfed41bb4862dff0e1ba827"
     },
     {
      "from": "2024-01-01",
@@ -6479,25 +6479,25 @@
      "text_as_of": null,
      "units": 50,
      "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3245",
-     "sha256": "c9cf9faedfc4de1b6576ad47fb0b0a629baf18c4ee3bbde1084e17c49961cdd7"
+     "sha256": "a2ccdbb3d38673b2ec033b2614dd8909453779ef5ae726adc1ba6b7844db83fa"
     },
     {
      "from": "2026-06-01",
      "to": "2026-12-31",
-     "status": "as captured",
+     "status": "replaced",
      "text_as_of": null,
-     "units": 49,
-     "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250",
-     "sha256": "097b08d80282139fda2cf75552616a3da66590afc4b865d4bd9cc671378b1f8e"
+     "units": 50,
+     "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3617",
+     "sha256": "c9e4eccddd2970f7c752299e0f3a6a447f1014e7a7458a42b75d4a29c13099d8"
     },
     {
      "from": "2027-01-01",
      "to": null,
-     "status": "not yet in force",
+     "status": "as captured",
      "text_as_of": null,
-     "units": 49,
-     "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3618",
-     "sha256": "3d20418bd88eda2e6a7bacb6b49dbc67aad14be63cb6a1553daf328c5d9112be"
+     "units": 52,
+     "source_url": "https://lex.vs.ch/api/fr/texts_of_law/211.250",
+     "sha256": "0b3967f02d5a8cb1b8dc4c9bfd0b58cfa876b9aa02a5ebad064d1e8c84bccd0d"
     }
    ]
   },

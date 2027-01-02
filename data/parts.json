@@ -818,10 +818,9 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "211-1-lacc",
-    "412-5-lffp"
+    "211-250-opea"
    ],
-   "sha256": "bd123801c31a0fb94efb6eeeac90ce275688d19966c8f060ce296c587a0102d7"
+   "sha256": "fc49db5aefd1e46680b46e6e23a94396b30f50b1504cfaf1677ddd7c84715905"
   }
  },
  "schema": 1
